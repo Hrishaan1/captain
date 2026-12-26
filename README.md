@@ -2,7 +2,7 @@
 
 A mobile-first, offline-ready team picker and draft board with a live-broadcast look. Add a list of players, split them into 2–6 fair teams, then run Draft Night pick by pick.
 
-**Live app:** deployed link is added here once the first release is live.
+**Live app:** https://captain-nine-theta.vercel.app  
 **Source:** https://github.com/Hrishaan1/captain
 
 ## What it does
